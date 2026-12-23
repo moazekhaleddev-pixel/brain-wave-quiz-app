@@ -10,7 +10,7 @@ import ErrMsg from "./ErrMsg";
 export default function LoginForm() {
   const [email, setEmail] = useState("moaz@cimascope.com");
   const [emailErr, setEmailErr] = useState(null);
-  const [password, setPassword] = useState("moaz@cimascope.com");
+  const [password, setPassword] = useState("123456");
   const [passwordErr, setPasswordErr] = useState(null);
 
   const { login, err } = useAuth();
